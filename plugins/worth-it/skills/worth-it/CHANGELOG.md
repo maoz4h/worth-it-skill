@@ -2,6 +2,9 @@
 
 Newest first. The first line under each date is what the skill shows users after an update, so keep it to one plain sentence.
 
+## 2026-12-01
+worth-it now also opens what a post points to (a quoted post, a link card, the author's replies), so it names the real tool or link.
+
 ## 2026-11-24
 When the same kind of post keeps coming, worth-it may ask you one short question, so its verdicts fit you better. Answers are also shorter now.
 
