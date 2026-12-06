@@ -2,6 +2,9 @@
 
 Newest first. The first line under each date is what the skill shows users after an update, so keep it to one plain sentence.
 
+## 2026-12-06
+Nothing changes in how worth-it works: the repo now has an AGENTS.md, so coding agents other than Claude Code can find their way around it.
+
 ## 2026-12-01
 worth-it now also opens what a post points to (a quoted post, a link card, the author's replies), so it names the real tool or link.
 
