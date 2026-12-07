@@ -96,7 +96,7 @@ When the same kind of post keeps coming (three or more in 30 days in `log.md`) a
 
 ## Keep a log
 
-Append one line per link to `log.md` in the data folder (when it's `.worth-it/` in a repo, commit and push it): `- <date> · <verdict> · <title or topic> · <link>`. It shows what kinds of posts keep fooling the feed, and feeds a later weekly digest.
+Append one line per link to `log.md` in the data folder (when it's `.worth-it/` in a repo, commit and push it): `- <date> · <verdict> · <title or topic> · <author> · <link>`. The author is who posted it, as `@handle (platform)` (from `info.txt` or the page), or `-` when you can't tell. Write "bait" in the title when the post is bait. The newsletter plugin can read the authors to propose new sources. It shows what kinds of posts keep fooling the feed, and feeds a later weekly digest.
 
 ## Keep a to-do list
 
