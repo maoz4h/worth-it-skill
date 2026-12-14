@@ -1,11 +1,17 @@
 {
   "name": "worth-it-skill",
-  "description": "Buzz filter for social-media links: is this reel worth your time?",
-  "owner": { "name": "worth-it" },
+  "description": "worth-it moved to maoz4h/brief-tools. This marketplace now installs that same plugin, so existing installs keep updating.",
+  "owner": {
+    "name": "worth-it"
+  },
   "plugins": [
     {
       "name": "worth-it",
-      "source": "./plugins/worth-it",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/maoz4h/brief-tools.git",
+        "path": "plugins/worth-it"
+      },
       "description": "Paste an Instagram, TikTok, YouTube, X or LinkedIn link and get Focus, Later or Skip, the real source behind the hype, and what to do with it."
     }
   ]
